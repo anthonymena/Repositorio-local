@@ -1,0 +1,78 @@
+/* Estilo general */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f7;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado */
+header {
+    background-color: #005f73;
+    color: white;
+    text-align: center;
+    padding: 2em 0;
+}
+
+header .perfil img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    border: 3px solid white;
+}
+
+header h1 {
+    margin: 0.5em 0 0.2em 0;
+}
+
+header h2 {
+    margin: 0;
+    font-weight: normal;
+}
+
+/* Secciones */
+section {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    max-width: 900px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h3 {
+    color: #005f73;
+    border-bottom: 2px solid #0a9396;
+    padding-bottom: 5px;
+}
+
+/* Listas */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin-bottom: 5px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #0a9396;
+    color: white;
+    padding: 1em 0;
+    margin-top: 30px;
+}
+
+/* Links */
+a {
+    color: #0a9396;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
